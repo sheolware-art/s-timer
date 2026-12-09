@@ -7,6 +7,14 @@ S-Timer is a single Python file built with PySide6 (Qt 6). It asks your desktop 
 down, the same way the "Shut Down" item in your menu does, so open apps get the chance to save
 their work. It has no telemetry and needs no network connection.
 
+<p align="center">
+  <img src="screenshots/main.png" width="300" alt="S-Timer set to 2 hours 30 minutes">
+  <img src="screenshots/countdown.png" width="300" alt="S-Timer counting down">
+</p>
+<p align="center">
+  <img src="screenshots/mini-window.png" width="300" alt="The S-Timer mini window">
+</p>
+
 S-Timer is free and open source software, developed by **Sheolware** and released under the
 [GNU General Public License v3.0 or later](LICENSE).
 
