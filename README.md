@@ -18,7 +18,7 @@ their work. It has no telemetry and needs no network connection.
 S-Timer is free and open source software, developed by **Sheolware** and released under the
 [GNU General Public License v3.0 or later](LICENSE).
 
-- Website: https://www.sheolware.com
+- Website: https://www.sheolware.com/s-timer/
 - Email: sheolmustafa@gmail.com
 - Contributing: [CONTRIBUTING.md](CONTRIBUTING.md)
 - Security reports: [SECURITY.md](SECURITY.md)
