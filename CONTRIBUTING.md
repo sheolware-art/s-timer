@@ -2,7 +2,7 @@
 
 Thank you for your interest in S-Timer. Bug reports and code contributions are welcome.
 
-S-Timer is developed and maintained by **Sheolware** (https://www.sheolware.com).
+S-Timer is developed and maintained by **Sheolware** (https://www.sheolware.com, sheolmustafa@gmail.com).
 
 ## Before you start
 

@@ -19,6 +19,7 @@ S-Timer is free and open source software, developed by **Sheolware** and release
 [GNU General Public License v3.0 or later](LICENSE).
 
 - Website: https://www.sheolware.com
+- Email: sheolmustafa@gmail.com
 - Contributing: [CONTRIBUTING.md](CONTRIBUTING.md)
 - Security reports: [SECURITY.md](SECURITY.md)
 
@@ -118,4 +119,4 @@ to the official app that users could mistake one for the other. See [TRADEMARKS.
 
 ---
 
-**Sheolware** · https://www.sheolware.com
+**Sheolware** · https://www.sheolware.com · sheolmustafa@gmail.com

@@ -17,6 +17,7 @@ Report privately through one of these channels:
 
 - the **Report a vulnerability** button in the repository's Security tab (GitHub private
   vulnerability reporting)
+- email: sheolmustafa@gmail.com
 - the contact options on https://www.sheolware.com
 
 Please include:
