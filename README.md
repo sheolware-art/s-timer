@@ -110,6 +110,10 @@ The names "S-Timer" and "Sheolware", the SHEOLWARE wordmark and the S-Timer icon
 the code license. Modified versions must use a different name and icon and must not look so close
 to the official app that users could mistake one for the other. See [TRADEMARKS.md](TRADEMARKS.md).
 
+Linux distributions and app stores such as Flathub, Debian, Fedora, Arch, Homebrew and winget
+are welcome to package S-Timer under its own name and icon; see
+[TRADEMARKS.md](TRADEMARKS.md#packages-from-distributions-and-app-stores).
+
 ### Third-party components
 
 | Component | License |
